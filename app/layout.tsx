@@ -5,9 +5,44 @@ import { Navbar } from '@/components/navigation/Navbar';
 import { Footer } from '@/components/navigation/Footer';
 
 export const metadata: Metadata = {
-  title: 'TSL — Documenting African Builders in Real Time',
+  title: {
+    default: 'The Startup Lense',
+    template: '%s | The Startup Lense',
+  },
   description: 'The Bloomberg + YouTube + LinkedIn for early-stage African builders. Discover, follow, and map African tech startups while they are still building.',
   keywords: ['African Founders', 'Startups Africa', 'Tech in Africa', 'Builder Journey', 'Ghana', 'Nigeria', 'Kenya', 'South Africa'],
+  icons: {
+    icon: [
+      {
+        url: '/assets/brand/tsl-logo-black.png',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/assets/brand/tsl-logo-white.png',
+        media: '(prefers-color-scheme: dark)',
+      },
+    ],
+    shortcut: [
+      {
+        url: '/assets/brand/tsl-logo-black.png',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/assets/brand/tsl-logo-white.png',
+        media: '(prefers-color-scheme: dark)',
+      },
+    ],
+    apple: [
+      {
+        url: '/assets/brand/tsl-logo-black.png',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/assets/brand/tsl-logo-white.png',
+        media: '(prefers-color-scheme: dark)',
+      },
+    ],
+  },
 };
 
 export default function RootLayout({

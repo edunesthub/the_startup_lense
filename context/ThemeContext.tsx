@@ -16,27 +16,43 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<Theme>('dark');
   const [mounted, setMounted] = useState(false);
 
+  const applyTheme = (targetTheme: Theme) => {
+    if (targetTheme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+    
+    // Update favicon according to theme
+    const logoPath = targetTheme === 'dark'
+      ? '/assets/brand/tsl-logo-white.png'
+      : '/assets/brand/tsl-logo-black.png';
+    const existingIcons = document.querySelectorAll<HTMLLinkElement>("link[rel*='icon']");
+    if (existingIcons.length > 0) {
+      existingIcons.forEach((link) => {
+        link.href = logoPath;
+      });
+    } else {
+      const link = document.createElement('link');
+      link.rel = 'icon';
+      link.href = logoPath;
+      document.head.appendChild(link);
+    }
+  };
+
   useEffect(() => {
     setMounted(true);
     const stored = localStorage.getItem('tsl-theme') as Theme | null;
     const initialTheme = (stored === 'light' || stored === 'dark') ? stored : 'dark';
     
     setThemeState(initialTheme);
-    if (initialTheme === 'dark') {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
+    applyTheme(initialTheme);
   }, []);
 
   const setTheme = (newTheme: Theme) => {
     setThemeState(newTheme);
     localStorage.setItem('tsl-theme', newTheme);
-    if (newTheme === 'dark') {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
+    applyTheme(newTheme);
   };
 
   const toggleTheme = () => {
