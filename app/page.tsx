@@ -95,57 +95,57 @@ export default function HomePage() {
 
             {/* Right Column (6 Cols) — Highly Visual Interactive Live Telemetry Terminal & Dashboard Mockup */}
             <div className="lg:col-span-6 relative">
-              <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#0071E3]/20 dark:bg-[#00D4FF]/20 rounded-full blur-3xl pointer-events-none" />
+              <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#0071E3]/15 dark:bg-[#00D4FF]/20 rounded-full blur-3xl pointer-events-none" />
 
-              <div className="relative rounded-3xl p-6 bg-[#09090B] border border-zinc-800 text-white shadow-2xl space-y-4 font-mono">
+              <div className="relative rounded-3xl p-6 bg-white dark:bg-[#09090B] border border-slate-200 dark:border-zinc-800 text-[#1D1D1F] dark:text-white shadow-xl dark:shadow-2xl space-y-4 font-mono transition-colors">
                 
                 {/* Terminal Header */}
-                <div className="flex items-center justify-between border-b border-zinc-800 pb-3 text-xs">
+                <div className="flex items-center justify-between border-b border-slate-200 dark:border-zinc-800 pb-3 text-xs">
                   <div className="flex items-center gap-2">
-                    <Radio size={14} className="text-[#00D4FF] animate-pulse" />
-                    <span className="font-bold text-white">TSL RADAR TERMINAL</span>
+                    <Radio size={14} className="text-[#0071E3] dark:text-[#00D4FF] animate-pulse" />
+                    <span className="font-bold text-[#1D1D1F] dark:text-white">TSL RADAR TERMINAL</span>
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-bold border border-emerald-500/20">
+                  <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold border border-emerald-500/20">
                     LIVE FEED
                   </span>
                 </div>
 
                 {/* Visual Telemetry Metric Tiles Grid */}
                 <div className="grid grid-cols-2 gap-3">
-                  <div className="p-3.5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 space-y-1">
-                    <div className="flex items-center justify-between text-[10px] text-zinc-400">
+                  <div className="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-zinc-900/90 border border-slate-200/80 dark:border-zinc-800/80 space-y-1">
+                    <div className="flex items-center justify-between text-[10px] text-slate-500 dark:text-zinc-400">
                       <span>LENS SCORE</span>
-                      <TrendingUp size={12} className="text-[#00D4FF]" />
+                      <TrendingUp size={12} className="text-[#0071E3] dark:text-[#00D4FF]" />
                     </div>
-                    <div className="text-xl font-extrabold text-white">98.4 // TOP 1%</div>
-                    <div className="text-[10px] text-[#00D4FF] font-bold">+42% Update Velocity</div>
+                    <div className="text-xl font-extrabold text-[#1D1D1F] dark:text-white">98.4 // TOP 1%</div>
+                    <div className="text-[10px] text-[#0071E3] dark:text-[#00D4FF] font-bold">+42% Update Velocity</div>
                   </div>
 
-                  <div className="p-3.5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 space-y-1">
-                    <div className="flex items-center justify-between text-[10px] text-zinc-400">
+                  <div className="p-3.5 rounded-2xl bg-[#F5F5F7] dark:bg-zinc-900/90 border border-slate-200/80 dark:border-zinc-800/80 space-y-1">
+                    <div className="flex items-center justify-between text-[10px] text-slate-500 dark:text-zinc-400">
                       <span>CAPITAL SIGNAL</span>
-                      <Activity size={12} className="text-emerald-400" />
+                      <Activity size={12} className="text-emerald-600 dark:text-emerald-400" />
                     </div>
-                    <div className="text-xl font-extrabold text-white">$1.24B</div>
-                    <div className="text-[10px] text-emerald-400 font-bold">82 Regional Hubs</div>
+                    <div className="text-xl font-extrabold text-[#1D1D1F] dark:text-white">$1.24B</div>
+                    <div className="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold">82 Regional Hubs</div>
                   </div>
                 </div>
 
                 {/* Featured Builder Stream Tile */}
-                <div className="p-4 rounded-2xl bg-zinc-900/90 border border-zinc-800 space-y-2.5">
+                <div className="p-4 rounded-2xl bg-[#F5F5F7] dark:bg-zinc-900/90 border border-slate-200/80 dark:border-zinc-800 space-y-2.5">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
                       <Avatar src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400" alt="Kofi Ansah" size="md" isVerified />
                       <div>
-                        <div className="font-bold text-sm text-white">Kofi Ansah 🇬🇭</div>
-                        <div className="text-[11px] text-zinc-400">Founder @ FreightPulse</div>
+                        <div className="font-bold text-sm text-[#1D1D1F] dark:text-white">Kofi Ansah 🇬🇭</div>
+                        <div className="text-[11px] text-slate-500 dark:text-zinc-400">Founder @ FreightPulse</div>
                       </div>
                     </div>
                     <StartupLensScore score={94} size="sm" />
                   </div>
 
-                  <div className="p-3 rounded-xl bg-black/80 border border-zinc-800 text-xs font-sans text-zinc-300 leading-relaxed">
-                    <span className="font-mono text-[#00D4FF] font-bold text-[10px] uppercase block mb-1">
+                  <div className="p-3 rounded-xl bg-white dark:bg-black/80 border border-slate-200 dark:border-zinc-800 text-xs font-sans text-slate-700 dark:text-zinc-300 leading-relaxed shadow-xs dark:shadow-none">
+                    <span className="font-mono text-[#0071E3] dark:text-[#00D4FF] font-bold text-[10px] uppercase block mb-1">
                       Raw Progress Log // Tema Port Pilot
                     </span>
                     "Slashed truck vessel loading wait times from 14 hours to 42 minutes across pilot fleet."
